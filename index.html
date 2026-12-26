@@ -182,10 +182,10 @@ nav a[href="#lounge"]{overflow:visible}nav a[data-n]:not([data-n=""])::after{con
 <input id="email" type="email" placeholder="Admin email" hidden>
 <input id="pass" type="password" placeholder="Password" required>
 <button class="sun">Enter ▶</button><p id="err" role="alert"></p><button type="button" class="install sun">📲 Install App</button></form></div>
-<header><h2 style="margin:0">🎓 12th Science ’26</h2><button id="theme" aria-label="Theme">🌓</button></header>
+<header><h2 style="margin:0">🎓 12th ’26</h2><button id="theme" aria-label="Theme">🌓</button></header>
 <main>
 <section id="home"><div id="bday" hidden></div>
-<div class="top"><h1>RNPS</h1><p>12th Science · 2026</p></div>
+<div class="top"><h1>RNPS</h1><p>12th · 2026</p></div>
 <div id="slides"></div><p class="hint">← Swipe →</p>
 <div id="blackboard" class="part"><div class="board"><h2>Our Class, Our Story ♡</h2>
 <div id="names"></div></div>
@@ -254,7 +254,7 @@ function drawNames() {
     const b = el('button', s.full_name);
     b.onclick = async () => {
       $('pName').textContent = s.full_name;
-      $('pBio').textContent = s.bio || '12th Science · 2026';
+      $('pBio').textContent = s.bio || '12th · 2026';
       $('pMsg').textContent = s.message || '';
       $('pPic').hidden = true;
       $('profile').showModal();
@@ -277,7 +277,7 @@ async function drawMe() {
     $('eDay').value = +day || ''; $('eMon').value = +mon || '';
   }
   $('meName').textContent = s.full_name;
-  $('meBio').textContent = s.bio || '12th Science · 2026';
+  $('meBio').textContent = s.bio || '12th · 2026';
   $('meMsg').textContent = s.message || '';
   $('mePic').hidden = true;
   const url = await link(s.avatar_path);
